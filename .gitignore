@@ -1,0 +1,6 @@
+.venv/
+api_response_raw.json
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
